@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Main</class>
+ <widget class="QMainWindow" name="Main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuMenu">
+    <property name="title">
+     <string>Menu</string>
+    </property>
+    <addaction name="actionlembaga_riset"/>
+    <addaction name="actionsistem_inovasi"/>
+    <addaction name="actionpelaku_pertanian"/>
+    <addaction name="actionfaktor_pendukung"/>
+    <addaction name="actioninovasi_pertanian"/>
+   </widget>
+   <addaction name="menuMenu"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionlembaga_riset">
+   <property name="text">
+    <string>lembaga_riset</string>
+   </property>
+  </action>
+  <action name="actionsistem_inovasi">
+   <property name="text">
+    <string>sistem_inovasi</string>
+   </property>
+  </action>
+  <action name="actionpelaku_pertanian">
+   <property name="text">
+    <string>pelaku_pertanian</string>
+   </property>
+  </action>
+  <action name="actionfaktor_pendukung">
+   <property name="text">
+    <string>faktor_pendukung</string>
+   </property>
+  </action>
+  <action name="actioninovasi_pertanian">
+   <property name="text">
+    <string>inovasi_pertanian
+</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
