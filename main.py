@@ -10,6 +10,7 @@ from pelaku_pertanian import PelakuPertanianWindow
 from faktor_pendukung import FaktorPendukungWindow
 
 
+
 class Main(QMainWindow):
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -21,7 +22,6 @@ class Main(QMainWindow):
         self.ui.actionlembaga_riset.triggered.connect(self.open_lembaga_riset)
         self.ui.actionsistem_inovasi.triggered.connect(self.open_sistem_inovasi)
         self.ui.actionpelaku_pertanian.triggered.connect(self.open_pelaku_pertanian)
-        self.ui.actionfaktor_pendukung.triggered.connect(self.open_faktor_pendukung)
 
     def open_inovasi_pertanian(self):
         self.window_inovasi = InovasiPertanianWindow()
@@ -39,9 +39,6 @@ class Main(QMainWindow):
         self.window_pelaku = PelakuPertanianWindow()
         self.window_pelaku.show()
 
-    def open_faktor_pendukung(self):
-        self.window_faktor = FaktorPendukungWindow()
-        self.window_faktor.show()
 
 
 if __name__ == "__main__":

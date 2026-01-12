@@ -2,4 +2,4 @@
 name = "PySide Widgets Project"
 
 [tool.pyside6-project]
-files = ["crudDB.py", "db_inovasi_pertanian.py", "db_inovasi_pertanian.ui", "faktor_pendukung.py", "form.ui", "lembaga_riset.py", "main.py", "pelaku_pertanian.py", "sistem_inovasi.py", "ui_db_inovasi_pertanian.py"]
+files = ["crudDB.py", "db_inovasi_pertanian.py", "db_inovasi_pertanian.ui", "faktor_pendukung.py", "lembaga_riset.py", "main.py", "pelaku_pertanian.py", "sistem_inovasi.py", "ui_db_inovasi_pertanian.py"]
